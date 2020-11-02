@@ -1,11 +1,17 @@
 # How to write ConnectionStrings's TelemetryStorage ?
 
 
+***
+
 ## TDengine
 
     `"TelemetryStorage": "DataSource=taos;DataBase=IoTSharp;Username=root;Password=taosdata;Port=6030",`
 
-     More info click to https://github.com/maikebing/Maikebing.EntityFrameworkCore.Taos
+More info click to https://github.com/maikebing/Maikebing.EntityFrameworkCore.Taos
+
+
+***
+
 
 ## InfluxDB 2.0 
 
@@ -15,3 +21,5 @@ latest is an IotSharp-only configuration item that determines when the latest da
 
 More info click to https://docs.influxdata.com/influxdb/v2.0/query-data/get-started/query-influxdb/#2-specify-a-time-range
 
+
+***
